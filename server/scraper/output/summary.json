@@ -1,0 +1,18 @@
+{
+  "nome_do_produto": "Sapata Flexível para esteiras sem-fim",
+  "tipo_do_produto": "Máquinas",
+  "descricao_do_produto": "A tecnologia consiste em uma sapata flexível para máquinas de grande porte com uma configuração construtiva que fornece flexibilidade e adaptabilidade ao terreno em que a máquina se movimenta. Além disso, quando utiliza-se a sapata flexível, é possível a substituição na esteira sem-fim apenas de parte desgastada ou quebrada da sapata. O método de fabricação da sapata flexível é simples, de baixo custo e sem necessidade de fundição.",
+  "vantagens_do_produto": [
+    "Fornece flexibilidade e adaptabilidade ao terreno",
+    "Permite a substituição de apenas parte desgastada ou quebrada da sapata",
+    "Método de fabricação simples e de baixo custo",
+    "Sem necessidade de fundição"
+  ],
+  "numero_da_patente": null,
+  "supervisores_contato": [],
+  "tags_relacionadas_ao_produto": [
+    "Engenharia Mecânica",
+    "Parceria e Desenvolvimento",
+    "Máquinas"
+  ]
+}
