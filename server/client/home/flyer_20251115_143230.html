@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer do Produto</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .flyer-container {
+            width: 210mm;
+            height: 297mm;
+            background: white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 30px 40px;
+            text-align: center;
+        }
+        
+        .product-name {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .product-type {
+            font-size: 1.3em;
+            opacity: 0.9;
+            font-style: italic;
+        }
+        
+        .content {
+            padding: 40px;
+            height: calc(100% - 200px);
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        .description {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #555;
+            text-align: justify;
+        }
+        
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .advantage-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .advantage-item::before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        .patent-info {
+            background: #e8f4fd;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px dashed #3498db;
+        }
+        
+        .patent-number {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .supervisors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .supervisor-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .supervisor-name {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .supervisor-contact {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .tag {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #2c3e50;
+            color: white;
+            padding: 15px 40px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 6em;
+            color: rgba(52, 152, 219, 0.1);
+            font-weight: bold;
+            pointer-events: none;
+            user-select: none;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .flyer-container {
+                box-shadow: none;
+                border-radius: 0;
+                width: 100%;
+                height: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="flyer-container">
+        <div class="watermark">INOVAÇÃO</div>
+        
+        <!-- Cabeçalho -->
+        <div class="header">
+            <div class="product-name">Controle biológico da ferrugem asiática da soja por fungo antagonista</div>
+            <div class="product-type">Patente</div>
+        </div>
+        
+        <!-- Conteúdo Principal -->
+        <div class="content">
+            <!-- Descrição -->
+            <div class="section">
+                <div class="section-title">📋 Descrição do Produto</div>
+                <div class="description">O controle biológico da ferrugem asiática da soja por fungo antagonista é uma solução inovadora desenvolvida por pesquisadores da UENP. A ferrugem asiática da soja é uma doença que afeta a cultura da soja, causando perdas significativas na produção. O método de controle biológico utiliza um fungo obtido de lesões na planta para combater a doença de forma sustentável. A pesquisa foi premiada pelo governo estadual do Paraná por promover soluções sustentáveis na agricultura. Os pesquisadores responsáveis são Mayra Costa da Cruz Gallo de Carvalho, Everson Pedro Zeny e Larissa de Assis Carretts.</div>
+            </div>
+            
+            <!-- Vantagens -->
+            <div class="section">
+                <div class="section-title">⭐ Vantagens e Benefícios</div>
+                <div class="advantages-grid">
+                    <div class="advantage-item">Solução sustentável para o controle da ferrugem asiática da soja</div><div class="advantage-item">Redução de perdas na produção de soja</div><div class="advantage-item">Promoção de práticas agrícolas sustentáveis</div><div class="advantage-item">Reconhecimento do governo estadual do Paraná</div><div class="advantage-item">Desenvolvimento de uma solução inovadora para a agricultura</div>
+                </div>
+            </div>
+            
+            <!-- Patente -->
+            <div class="section">
+                <div class="section-title">📜 Informações da Patente</div>
+                <div class="patent-info">
+                    <div class="patent-number">Nº da Patente: Não especificado</div>
+                </div>
+            </div>
+            
+            <!-- Supervisores -->
+            <div class="section">
+                <div class="section-title">👥 Contato dos Supervisores</div>
+                <div class="supervisors-grid">
+                    
+                <div class="supervisor-card">
+                    <div class="supervisor-name">Mayra Costa da Cruz Gallo de Carvalho</div>
+                    <div class="supervisor-contact">📧 Email não informado</div>
+                    <div class="supervisor-contact">📞 Telefone não informado</div>
+                </div>
+            
+                <div class="supervisor-card">
+                    <div class="supervisor-name">Everson Pedro Zeny</div>
+                    <div class="supervisor-contact">📧 Email não informado</div>
+                    <div class="supervisor-contact">📞 Telefone não informado</div>
+                </div>
+            
+                <div class="supervisor-card">
+                    <div class="supervisor-name">Larissa de Assis Carretts</div>
+                    <div class="supervisor-contact">📧 Email não informado</div>
+                    <div class="supervisor-contact">📞 Telefone não informado</div>
+                </div>
+            
+                </div>
+            </div>
+            
+            <!-- Tags -->
+            <div class="section">
+                <div class="section-title">🏷️ Tags Relacionadas</div>
+                <div class="tags-container">
+                    <div class="tag">Agronomia</div><div class="tag">Parceria e Desenvolvimento</div><div class="tag">Agricultura</div><div class="tag">Ferrugem Asiática da Soja</div><div class="tag">Controle biológico</div><div class="tag">Fungo antagonista</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Rodapé -->
+        <div class="footer">
+            Gerado em 15/11/2025 às 14:32 | ContentGen Flyer System
+        </div>
+    </div>
+</body>
+</html>

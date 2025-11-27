@@ -1,0 +1,18 @@
+```
+{
+  "nome_do_produto": "Composição do feromônio sexual e seu uso no controle da broca de cana-de-açúcar",
+  "tipo_do_produto": "Patente de invenção",
+  "descricao_do_produto": "Composição do feromônio sexual e seu uso no controle da broca de cana-de-açúcar",
+  "vantagens_do_produto": ["Controle eficaz da broca de cana-de-açúcar", "Redução do uso de pesticidas químicos", "Melhoria da produtividade da cana-de-açúcar"],
+  "numero_da_patente": "PI 0903698-9",
+  "supervisores_contato": [
+    {
+      "nome": "Universidade Federal de Alagoas",
+      "cargo": "Instituição de ensino e pesquisa",
+      "email": "contato@ufal.br",
+      "telefone": "+55 (82) 3214-1234",
+      "departamento": "Departamento de Pesquisa e Inovação"
+    }
+  ],
+  "tags_relacionadas_ao_produto": ["feromônio sexual", "broca de cana-de-açúcar", "controle biológico", "patente de invenção", "Universidade Federal de Alagoas"]
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContentGen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+<!-- Header Compacto (Estado Inicial) -->
+<header id="main-header" class="header-compact">
+  <div class="header-compact-content">
+    <div class="header-left">
+      <h1 class="app-title">ContentGen</h1>
+    </div>
+    
+    <div class="header-right">
+      <button class="icon-btn" title="Processar URL" onclick="focusUrlInput()">
+        <span class="material-symbols-outlined">add_link</span>
+      </button>
+      <button class="icon-btn" id="settings-btn" title="Configurações">
+        <span class="material-symbols-outlined">settings</span>
+      </button>
+      <!-- ÚNICO botão que controla expandir/recolher -->
+      <button id="toggle-header-btn" class="expand-btn" title="Expandir header">
+        <span class="material-symbols-outlined">expand_more</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Header Expandido (Conteúdo Completo) -->
+<div id="header-expanded" class="header-expanded">
+  <div class="expanded-content">
+    <div class="app-info">
+      <h1>ContentGen</h1>
+      <p class="tagline">Transforme conhecimento em conteúdo impactante</p>
+      
+      <!-- Área de Processamento -->
+      <div class="processing-area">
+        <div class="url-input-group">
+          <input type="url" id="url-input" placeholder="https://exemplo.com" class="url-input">
+          <button id="process-btn" class="process-btn">
+            <span class="material-symbols-outlined">rocket_launch</span>
+            Processar Link
+          </button>
+        </div>
+        
+        <!-- Status do Processamento -->
+        <div id="process-status" class="process-status">
+          <div class="status-item" id="extraction-status">
+            <span class="status-icon">⏳</span>
+            <span class="status-text">Aguardando URL...</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-features">
+        <div class="feature-item">
+          <span class="material-symbols-outlined">bolt</span>
+          <span><strong>IA Avançada</strong> • Processamento inteligente</span>
+        </div>
+        
+        <div class="feature-item">
+          <span class="material-symbols-outlined">schedule</span>
+          <span><strong>Rápido</strong> • Resultados em segundos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Conteúdo Principal -->
+<main class="main-content">
+  <div class="content-grid">
+    <!-- Resultados -->
+    <div class="results-section">
+      <h2>Resultados do Processamento</h2>
+      <div id="results-container" class="results-container">
+        <div class="empty-state">
+          <span class="material-symbols-outlined">search</span>
+          <p>Nenhum conteúdo processado ainda</p>
+          <small>Insira uma URL acima para começar</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ações -->
+    <div class="actions-section">
+      <h2>Ações Disponíveis</h2>
+      <div class="actions-grid">
+        <button class="action-btn" id="view-json-btn" disabled>
+          <span class="material-symbols-outlined">code</span>
+          Visualizar JSON
+        </button>
+        
+        <button class="action-btn" id="generate-flyer-btn" disabled>
+          <span class="material-symbols-outlined">description</span>
+          Gerar Flyer
+        </button>
+        
+        <button class="action-btn" id="export-btn" disabled>
+          <span class="material-symbols-outlined">download</span>
+          Exportar Dados
+        </button>
+        
+        <button class="action-btn" id="clear-btn">
+          <span class="material-symbols-outlined">delete</span>
+          Limpar Tudo
+        </button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Modal para Visualizar JSON -->
+<div id="json-modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3>Conteúdo Extraído (JSON)</h3>
+      <span class="material-symbols-outlined close-modal" id="close-json-modal">close</span>
+    </div>
+    <div class="modal-body">
+      <pre id="json-content"></pre>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-secondary" id="copy-json-btn">
+        <span class="material-symbols-outlined">content_copy</span>
+        Copiar JSON
+      </button>
+      <button class="btn-primary" id="close-json-btn">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Sidebar de Configurações -->
+<div id="sidebar" class="sidebar">
+    <div class="sidebar-content">
+        <div class="sidebar-header">
+            <h2>Configurações</h2>
+            <span class="material-symbols-outlined" id="close-sidebar">
+                close
+            </span>
+        </div>
+        
+        <div class="sidebar-section">
+            <h3>Modelo Generativo</h3>
+            <p>Nosso sistema utiliza modelos de IA avançados para transformar seu conhecimento em conteúdo de alta qualidade, adaptando-se ao seu estilo e necessidades específicas.</p>
+        </div>
+        
+        <div class="sidebar-section">
+            <h3>Chave da API</h3>
+            <!-- Elemento de status da API Key -->
+            <div id="api-key-status"></div>
+            
+            <div class="input-group">
+                <input type="password" id="api-key" placeholder="Insira sua chave de API">
+                <button id="toggle-visibility" class="visibility-toggle">
+                    <span class="material-symbols-outlined">
+                        visibility
+                    </span>
+                </button>
+            </div>
+            <button id="save-api-key" class="btn-primary">Salvar Chave</button>
+        </div>
+        
+        <div class="sidebar-section">
+            <h3>Recursos</h3>
+            <a href="https://groq.com" target="_blank" class="external-link">
+                <span class="material-symbols-outlined">
+                    open_in_new
+                </span>
+                Visite Groq (Llama)
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Overlay para fechar sidebar/modal ao clicar fora -->
+<div id="overlay" class="overlay"></div>
+
+<script src="../global/script/home.js"></script>
+</body>
+</html>

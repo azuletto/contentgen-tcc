@@ -1,0 +1,2202 @@
+2025-11-04 12:01:12,229 - WARNING -  * Debugger is active!
+2025-11-04 12:01:12,234 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:01:29,743 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.5.11:5000
+2025-11-04 12:01:29,744 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:01:29,746 - INFO -  * Restarting with stat
+2025-11-04 12:01:31,048 - WARNING -  * Debugger is active!
+2025-11-04 12:01:31,053 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:01:37,699 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:37] "GET /status HTTP/1.1" 200 -
+2025-11-04 12:01:39,755 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:39] "POST /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:01:41,801 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:41] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:01:43,840 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:43] "POST /process HTTP/1.1" 200 -
+2025-11-04 12:01:43,841 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:01:43,841 - INFO - 🔧 [12:01:43] Iniciando configuração do driver
+2025-11-04 12:01:43,841 - INFO - 🔧 [12:01:43] Procurando navegadores Chrome/Chromium
+2025-11-04 12:01:43,842 - INFO - 🔧 [12:01:43] Paths do Chrome verificados: 4
+2025-11-04 12:01:43,843 - INFO - 🔧 [12:01:43] Paths do Chromium verificados: 2
+2025-11-04 12:01:44,070 - INFO - ✅ [12:01:44] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:01:44,272 - INFO - ✅ [12:01:44] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:01:44,273 - INFO - 🔧 [12:01:44] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:01:44,274 - INFO - 🔧 [12:01:44] Configurando ChromeDriver
+2025-11-04 12:01:44,275 - INFO - ✅ [12:01:44] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 12:01:44,276 - INFO - 🔧 [12:01:44] Criando instância do WebDriver
+2025-11-04 12:01:45,998 - INFO - ✅ [12:01:45] Chromium inicializado - Tempo: 2.16s
+2025-11-04 12:01:45,998 - INFO - 🔧 [12:01:45] Iniciando extração de HTML - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:01:45,999 - INFO - 🔧 [12:01:45] Validando URL - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:01:46,000 - INFO - ✅ [12:01:45] URL validada
+2025-11-04 12:01:46,000 - INFO - 🔧 [12:01:46] Carregando página com Chromium
+2025-11-04 12:01:48,063 - INFO - 🔧 [12:01:48] Página carregada
+2025-11-04 12:01:48,064 - INFO - 🔧 [12:01:48] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 12:01:48,085 - INFO - ✅ [12:01:48] Página carregada completamente
+2025-11-04 12:01:48,085 - INFO - 🔧 [12:01:48] Aguardando conteúdo dinâmico
+2025-11-04 12:01:48,887 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:48] "[33mGET /get-json HTTP/1.1[0m" 404 -
+2025-11-04 12:01:50,939 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:50] "[33mPOST /gerar-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:01:52,987 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:52] "[33mGET /download-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:01:55,019 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:55] "[31m[1mPOST /process HTTP/1.1[0m" 400 -
+2025-11-04 12:01:56,123 - INFO - 🔧 [12:01:56] Scroll executado para carregar conteúdo
+2025-11-04 12:01:56,138 - INFO - ✅ [12:01:56] HTML capturado - Tamanho: 63104 caracteres
+2025-11-04 12:01:56,139 - INFO - 🔧 [12:01:56] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 12:01:56,140 - INFO - 🔧 [12:01:56] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 12:01:56,142 - INFO - 🔧 [12:01:56] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 12:01:56,144 - INFO - 🔧 [12:01:56] Arquivo escrito - Tamanho: 63104 caracteres
+2025-11-04 12:01:56,145 - INFO - ✅ [12:01:56] HTML salvo com sucesso - Tamanho do arquivo: 63951 bytes
+2025-11-04 12:01:57,051 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:57] "[33mPOST /gerar-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:01:58,146 - INFO - 🔧 [12:01:58] Parser encontrado, executando...
+2025-11-04 12:01:58,146 - INFO - 🔧 [12:01:58] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 12:01:58,147 - INFO - 🔧 [12:01:58] Iniciando subprocesso do parser
+2025-11-04 12:01:59,088 - INFO - 127.0.0.1 - - [04/Nov/2025 12:01:59] "[31m[1mPOST /set-api-key HTTP/1.1[0m" 400 -
+2025-11-04 12:01:59,105 - INFO - ❌ [12:01:59] Erro no processo do parser - Detalhes: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    re
+2025-11-04 12:01:59,107 - INFO - ❌ [12:01:59] Extração falhou - Tempo decorrido: 13.11s, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 12:01:59,120 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 398, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 502, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 425, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 12:01:59,122 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 12:01:59,126 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 398, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 537, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 502, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 425, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 12:01:59,127 - INFO - 🔧 [12:01:59] Fechando driver
+2025-11-04 12:02:01,382 - INFO - ✅ [12:02:01] Chromium fechado com sucesso - Tempo de vida: 17.54s
+2025-11-04 12:11:00,787 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\scraper.py', reloading
+2025-11-04 12:11:01,130 - INFO -  * Restarting with stat
+2025-11-04 12:11:02,643 - WARNING -  * Debugger is active!
+2025-11-04 12:11:02,648 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:11:03,144 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\scraper.py', reloading
+2025-11-04 12:11:03,324 - INFO -  * Restarting with stat
+2025-11-04 12:11:04,585 - WARNING -  * Debugger is active!
+2025-11-04 12:11:04,591 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:11:23,226 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:23] "GET /status HTTP/1.1" 200 -
+2025-11-04 12:11:25,282 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:25] "POST /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:11:27,321 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:27] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:11:29,362 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:29] "POST /process HTTP/1.1" 200 -
+2025-11-04 12:11:29,363 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:11:29,363 - INFO - 🔧 [12:11:29] Iniciando configuração do driver
+2025-11-04 12:11:29,364 - INFO - 🔧 [12:11:29] Procurando navegadores Chrome/Chromium
+2025-11-04 12:11:29,365 - INFO - 🔧 [12:11:29] Paths do Chrome verificados: 4
+2025-11-04 12:11:29,365 - INFO - 🔧 [12:11:29] Paths do Chromium verificados: 2
+2025-11-04 12:11:29,579 - INFO - ✅ [12:11:29] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:11:29,781 - INFO - ✅ [12:11:29] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:11:29,781 - INFO - 🔧 [12:11:29] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 12:11:29,782 - INFO - 🔧 [12:11:29] Configurando ChromeDriver
+2025-11-04 12:11:29,783 - INFO - ✅ [12:11:29] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 12:11:29,783 - INFO - 🔧 [12:11:29] Criando instância do WebDriver
+2025-11-04 12:11:31,523 - INFO - ✅ [12:11:31] Chromium inicializado - Tempo: 2.16s
+2025-11-04 12:11:31,524 - INFO - 🔧 [12:11:31] Iniciando extração de HTML - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:11:31,524 - INFO - 🔧 [12:11:31] Validando URL - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200
+2025-11-04 12:11:31,525 - INFO - ✅ [12:11:31] URL validada
+2025-11-04 12:11:31,525 - INFO - 🔧 [12:11:31] Carregando página com Chromium
+2025-11-04 12:11:34,237 - INFO - 🔧 [12:11:34] Página carregada
+2025-11-04 12:11:34,238 - INFO - 🔧 [12:11:34] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 12:11:34,258 - INFO - ✅ [12:11:34] Página carregada completamente
+2025-11-04 12:11:34,258 - INFO - 🔧 [12:11:34] Aguardando conteúdo dinâmico
+2025-11-04 12:11:34,407 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:34] "[33mGET /get-json HTTP/1.1[0m" 404 -
+2025-11-04 12:11:36,455 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:36] "[33mPOST /gerar-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:11:38,492 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:38] "[33mGET /download-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:11:40,530 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:40] "[31m[1mPOST /process HTTP/1.1[0m" 400 -
+2025-11-04 12:11:42,318 - INFO - 🔧 [12:11:42] Scroll executado para carregar conteúdo
+2025-11-04 12:11:42,333 - INFO - ✅ [12:11:42] HTML capturado - Tamanho: 63104 caracteres
+2025-11-04 12:11:42,334 - INFO - 🔧 [12:11:42] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 12:11:42,334 - INFO - 🔧 [12:11:42] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 12:11:42,335 - INFO - 🔧 [12:11:42] Limpando HTML de tags não essenciais
+2025-11-04 12:11:42,340 - INFO - ✅ [12:11:42] HTML limpo - Redução: 49,061 bytes (77.7%) - De: 63,104 para 14,043 caracteres
+2025-11-04 12:11:42,341 - INFO - 🔧 [12:11:42] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 12:11:42,343 - INFO - 🔧 [12:11:42] Arquivo escrito - Tamanho: 14043 caracteres
+2025-11-04 12:11:42,343 - INFO - ✅ [12:11:42] HTML salvo com sucesso - Tamanho do arquivo: 14153 bytes
+2025-11-04 12:11:42,560 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:42] "[33mPOST /gerar-pdf HTTP/1.1[0m" 404 -
+2025-11-04 12:11:44,345 - INFO - 🔧 [12:11:44] Parser encontrado, executando...
+2025-11-04 12:11:44,345 - INFO - 🔧 [12:11:44] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 12:11:44,347 - INFO - 🔧 [12:11:44] Iniciando subprocesso do parser
+2025-11-04 12:11:44,593 - INFO - 127.0.0.1 - - [04/Nov/2025 12:11:44] "[31m[1mPOST /set-api-key HTTP/1.1[0m" 400 -
+2025-11-04 12:11:45,552 - INFO - ❌ [12:11:45] Erro no processo do parser - Detalhes: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    re
+2025-11-04 12:11:45,552 - INFO - ❌ [12:11:45] Extração falhou - Tempo decorrido: 14.03s, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 12:11:45,562 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 12:11:45,563 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrinetecnologica.mec.gov.br/patentes-de-invencao/200-patente200, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 12:11:45,566 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 583, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 12:11:45,567 - INFO - 🔧 [12:11:45] Fechando driver
+2025-11-04 12:11:47,764 - INFO - ✅ [12:11:47] Chromium fechado com sucesso - Tempo de vida: 18.40s
+2025-11-04 12:30:11,288 - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:11] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:30:21,691 - INFO - 127.0.0.1 - - [04/Nov/2025 12:30:21] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:31:53,271 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.5.11:5000
+2025-11-04 12:31:53,272 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:31:53,274 - INFO -  * Restarting with stat
+2025-11-04 12:31:54,563 - WARNING -  * Debugger is active!
+2025-11-04 12:31:54,569 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:32:09,851 - INFO - 127.0.0.1 - - [04/Nov/2025 12:32:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:32:27,340 - INFO - 127.0.0.1 - - [04/Nov/2025 12:32:27] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:36:06,115 - INFO - 127.0.0.1 - - [04/Nov/2025 12:36:06] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:36:06,402 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-04 12:36:06,730 - INFO -  * Restarting with stat
+2025-11-04 12:36:08,144 - WARNING -  * Debugger is active!
+2025-11-04 12:36:08,150 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:36:08,418 - INFO - 127.0.0.1 - - [04/Nov/2025 12:36:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:36:17,280 - INFO - 127.0.0.1 - - [04/Nov/2025 12:36:17] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:37:46,043 - INFO - 127.0.0.1 - - [04/Nov/2025 12:37:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:37:46,710 - INFO - 127.0.0.1 - - [04/Nov/2025 12:37:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:37:55,884 - INFO - 127.0.0.1 - - [04/Nov/2025 12:37:55] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:37:56,727 - INFO - 127.0.0.1 - - [04/Nov/2025 12:37:56] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:38:00,608 - INFO - 127.0.0.1 - - [04/Nov/2025 12:38:00] "OPTIONS /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:38:00,877 - INFO - 127.0.0.1 - - [04/Nov/2025 12:38:00] "POST /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:41,861 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:41] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:42,336 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-04 12:40:42,580 - INFO -  * Restarting with stat
+2025-11-04 12:40:44,006 - WARNING -  * Debugger is active!
+2025-11-04 12:40:44,010 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:40:44,282 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:44] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:48,192 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:48] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:49,752 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:49] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:51,172 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:51] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:40:59,628 - INFO - 127.0.0.1 - - [04/Nov/2025 12:40:59] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:00,626 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:00] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:07,407 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:07] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:07,889 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:07] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:24,620 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:24] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:34,804 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:34] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:41,224 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:41] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:42,983 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:42] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:41:54,088 - INFO - 127.0.0.1 - - [04/Nov/2025 12:41:54] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:43:42,122 - INFO - 127.0.0.1 - - [04/Nov/2025 12:43:42] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:43:45,954 - INFO - 127.0.0.1 - - [04/Nov/2025 12:43:45] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:44:16,349 - INFO - 127.0.0.1 - - [04/Nov/2025 12:44:16] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:44:26,065 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.5.11:5000
+2025-11-04 12:44:26,066 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 12:44:26,068 - INFO -  * Restarting with stat
+2025-11-04 12:44:27,283 - WARNING -  * Debugger is active!
+2025-11-04 12:44:27,289 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 12:44:35,457 - INFO - 127.0.0.1 - - [04/Nov/2025 12:44:35] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:44:39,000 - INFO - 127.0.0.1 - - [04/Nov/2025 12:44:38] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:44:52,253 - INFO - 127.0.0.1 - - [04/Nov/2025 12:44:52] "OPTIONS /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:44:52,527 - INFO - 127.0.0.1 - - [04/Nov/2025 12:44:52] "POST /set-api-key HTTP/1.1" 200 -
+2025-11-04 12:46:29,101 - INFO - 127.0.0.1 - - [04/Nov/2025 12:46:29] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:46:32,036 - INFO - 127.0.0.1 - - [04/Nov/2025 12:46:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:46:39,524 - INFO - 127.0.0.1 - - [04/Nov/2025 12:46:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:47:30,257 - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:47:32,174 - INFO - 127.0.0.1 - - [04/Nov/2025 12:47:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:48:24,370 - INFO - 127.0.0.1 - - [04/Nov/2025 12:48:24] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:51:01,308 - INFO - 127.0.0.1 - - [04/Nov/2025 12:51:01] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:51:09,154 - INFO - 127.0.0.1 - - [04/Nov/2025 12:51:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 12:53:02,120 - INFO - 127.0.0.1 - - [04/Nov/2025 12:53:02] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:48:17,475 - INFO - 127.0.0.1 - - [04/Nov/2025 13:48:17] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:48:26,941 - INFO - 127.0.0.1 - - [04/Nov/2025 13:48:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:48:32,131 - INFO - 127.0.0.1 - - [04/Nov/2025 13:48:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:48:45,358 - INFO - 127.0.0.1 - - [04/Nov/2025 13:48:45] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:49:26,942 - INFO - 127.0.0.1 - - [04/Nov/2025 13:49:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:50:18,205 - INFO - 127.0.0.1 - - [04/Nov/2025 13:50:18] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:54:30,648 - INFO - 127.0.0.1 - - [04/Nov/2025 13:54:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:54:33,198 - INFO - 127.0.0.1 - - [04/Nov/2025 13:54:33] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:58:15,296 - INFO - 127.0.0.1 - - [04/Nov/2025 13:58:15] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 13:58:15,779 - INFO - 127.0.0.1 - - [04/Nov/2025 13:58:15] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:01:09,117 - INFO - 127.0.0.1 - - [04/Nov/2025 14:01:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:01:42,473 - INFO - 127.0.0.1 - - [04/Nov/2025 14:01:42] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:03:43,793 - INFO - 127.0.0.1 - - [04/Nov/2025 14:03:43] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-04 14:03:44,056 - INFO - 127.0.0.1 - - [04/Nov/2025 14:03:44] "POST /process HTTP/1.1" 200 -
+2025-11-04 14:03:44,077 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:03:44,094 - INFO - 🔧 [14:03:44] Iniciando configuração do driver
+2025-11-04 14:03:44,096 - INFO - 🔧 [14:03:44] Procurando navegadores Chrome/Chromium
+2025-11-04 14:03:44,101 - INFO - 🔧 [14:03:44] Paths do Chrome verificados: 4
+2025-11-04 14:03:44,103 - INFO - 🔧 [14:03:44] Paths do Chromium verificados: 2
+2025-11-04 14:03:44,440 - INFO - ✅ [14:03:44] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:03:44,640 - INFO - ✅ [14:03:44] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:03:44,642 - INFO - 🔧 [14:03:44] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:03:44,644 - INFO - 🔧 [14:03:44] Configurando ChromeDriver
+2025-11-04 14:03:44,658 - INFO - ✅ [14:03:44] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 14:03:44,659 - INFO - 🔧 [14:03:44] Criando instância do WebDriver
+2025-11-04 14:03:46,484 - INFO - ✅ [14:03:46] Chromium inicializado - Tempo: 2.39s
+2025-11-04 14:03:46,486 - INFO - 🔧 [14:03:46] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:03:46,490 - INFO - 🔧 [14:03:46] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:03:46,491 - INFO - ✅ [14:03:46] URL validada
+2025-11-04 14:03:46,492 - INFO - 🔧 [14:03:46] Carregando página com Chromium
+2025-11-04 14:03:55,404 - INFO - 127.0.0.1 - - [04/Nov/2025 14:03:55] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:04:05,379 - INFO - 127.0.0.1 - - [04/Nov/2025 14:04:05] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:04:12,181 - INFO - 🔧 [14:04:12] Página carregada
+2025-11-04 14:04:12,182 - INFO - 🔧 [14:04:12] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 14:04:12,209 - INFO - ✅ [14:04:12] Página carregada completamente
+2025-11-04 14:04:12,209 - INFO - 🔧 [14:04:12] Aguardando conteúdo dinâmico
+2025-11-04 14:04:14,409 - INFO - 127.0.0.1 - - [04/Nov/2025 14:04:14] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:04:20,230 - INFO - 🔧 [14:04:20] Scroll executado para carregar conteúdo
+2025-11-04 14:04:20,256 - INFO - ✅ [14:04:20] HTML capturado - Tamanho: 97752 caracteres
+2025-11-04 14:04:20,257 - INFO - 🔧 [14:04:20] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:04:20,260 - INFO - 🔧 [14:04:20] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:04:20,262 - INFO - 🔧 [14:04:20] Limpando HTML de tags não essenciais
+2025-11-04 14:04:20,281 - INFO - ✅ [14:04:20] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-04 14:04:20,282 - INFO - 🔧 [14:04:20] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 14:04:20,288 - INFO - 🔧 [14:04:20] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-04 14:04:20,291 - INFO - ✅ [14:04:20] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-04 14:04:20,892 - INFO - 127.0.0.1 - - [04/Nov/2025 14:04:20] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:04:22,296 - INFO - 🔧 [14:04:22] Parser encontrado, executando...
+2025-11-04 14:04:22,297 - INFO - 🔧 [14:04:22] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 14:04:22,297 - INFO - 🔧 [14:04:22] Iniciando subprocesso do parser
+2025-11-04 14:04:23,529 - INFO - ❌ [14:04:23] Erro no processo do parser - Detalhes: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    re
+2025-11-04 14:04:23,532 - INFO - ❌ [14:04:23] Extração falhou - Tempo decorrido: 37.05s, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 14:04:23,582 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 14:04:23,584 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar, Erro: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-11-04 14:04:23,590 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 583, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 49, in read_html_content
+    if not self.html_file_path.exists():
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 182, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 177, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 164, in process_html_with_ai
+    html_content = self.read_html_content()
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 63, in read_html_content
+    raise HTMLReadError(f"Erro ao ler HTML: {str(e)}")
+HTMLReadError: Erro ao ler HTML: 'GroqParser' object has no attribute 'html_file_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Andr\Desktop\Andr\TCC\ContentGen\server\scraper\ai_parser.py", line 185, in <module>
+    print(f"\u274c Erro no parser: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+
+2025-11-04 14:04:23,591 - INFO - 🔧 [14:04:23] Fechando driver
+2025-11-04 14:04:25,803 - INFO - ✅ [14:04:25] Chromium fechado com sucesso - Tempo de vida: 41.71s
+2025-11-04 14:10:19,956 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-04 14:10:20,412 - INFO -  * Restarting with stat
+2025-11-04 14:10:22,681 - WARNING -  * Debugger is active!
+2025-11-04 14:10:22,689 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 14:10:22,975 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:22] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:10:22,978 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:22] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:10:32,861 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:32] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-04 14:10:33,125 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:33] "POST /process HTTP/1.1" 200 -
+2025-11-04 14:10:33,126 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:10:33,127 - INFO - 🔧 [14:10:33] Iniciando configuração do driver
+2025-11-04 14:10:33,127 - INFO - 🔧 [14:10:33] Procurando navegadores Chrome/Chromium
+2025-11-04 14:10:33,128 - INFO - 🔧 [14:10:33] Paths do Chrome verificados: 4
+2025-11-04 14:10:33,129 - INFO - 🔧 [14:10:33] Paths do Chromium verificados: 2
+2025-11-04 14:10:33,439 - INFO - ✅ [14:10:33] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:10:33,658 - INFO - ✅ [14:10:33] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:10:33,659 - INFO - 🔧 [14:10:33] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:10:33,660 - INFO - 🔧 [14:10:33] Configurando ChromeDriver
+2025-11-04 14:10:33,661 - INFO - ✅ [14:10:33] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 14:10:33,662 - INFO - 🔧 [14:10:33] Criando instância do WebDriver
+2025-11-04 14:10:36,113 - INFO - ✅ [14:10:36] Chromium inicializado - Tempo: 2.99s
+2025-11-04 14:10:36,113 - INFO - 🔧 [14:10:36] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:10:36,114 - INFO - 🔧 [14:10:36] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:10:36,115 - INFO - ✅ [14:10:36] URL validada
+2025-11-04 14:10:36,115 - INFO - 🔧 [14:10:36] Carregando página com Chromium
+2025-11-04 14:10:41,516 - INFO - 🔧 [14:10:41] Página carregada
+2025-11-04 14:10:41,516 - INFO - 🔧 [14:10:41] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 14:10:41,535 - INFO - ✅ [14:10:41] Página carregada completamente
+2025-11-04 14:10:41,536 - INFO - 🔧 [14:10:41] Aguardando conteúdo dinâmico
+2025-11-04 14:10:44,378 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:44] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:10:49,556 - INFO - 🔧 [14:10:49] Scroll executado para carregar conteúdo
+2025-11-04 14:10:49,577 - INFO - ✅ [14:10:49] HTML capturado - Tamanho: 97754 caracteres
+2025-11-04 14:10:49,578 - INFO - 🔧 [14:10:49] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:10:49,579 - INFO - 🔧 [14:10:49] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:10:49,580 - INFO - 🔧 [14:10:49] Limpando HTML de tags não essenciais
+2025-11-04 14:10:49,586 - INFO - ✅ [14:10:49] HTML limpo - Redução: 36,871 bytes (37.7%) - De: 97,754 para 60,883 caracteres
+2025-11-04 14:10:49,587 - INFO - 🔧 [14:10:49] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 14:10:49,590 - INFO - 🔧 [14:10:49] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-04 14:10:49,591 - INFO - ✅ [14:10:49] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-04 14:10:50,141 - INFO - 127.0.0.1 - - [04/Nov/2025 14:10:50] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:10:51,593 - INFO - 🔧 [14:10:51] Parser encontrado, executando...
+2025-11-04 14:10:51,594 - INFO - 🔧 [14:10:51] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 14:10:51,594 - INFO - 🔧 [14:10:51] Iniciando subprocesso do parser
+2025-11-04 14:10:52,457 - INFO - ❌ [14:10:52] Erro no processo do parser - Detalhes: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+2025-11-04 14:10:52,457 - INFO - ❌ [14:10:52] Extração falhou - Tempo decorrido: 16.34s, Erro: Erro na execução do parser: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+2025-11-04 14:10:52,464 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+2025-11-04 14:10:52,465 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar, Erro: Erro na execução do parser: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+2025-11-04 14:10:52,468 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 583, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+2025-11-04 14:10:52,469 - INFO - 🔧 [14:10:52] Fechando driver
+2025-11-04 14:10:54,623 - INFO - ✅ [14:10:54] Chromium fechado com sucesso - Tempo de vida: 21.50s
+2025-11-04 14:13:06,742 - INFO - 127.0.0.1 - - [04/Nov/2025 14:13:06] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:13:06,758 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-04 14:13:07,047 - INFO -  * Restarting with stat
+2025-11-04 14:13:08,657 - WARNING -  * Debugger is active!
+2025-11-04 14:13:08,664 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 14:13:08,948 - INFO - 127.0.0.1 - - [04/Nov/2025 14:13:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:13:54,721 - INFO - 127.0.0.1 - - [04/Nov/2025 14:13:54] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-04 14:13:54,984 - INFO - 127.0.0.1 - - [04/Nov/2025 14:13:54] "POST /process HTTP/1.1" 200 -
+2025-11-04 14:13:54,986 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:13:54,986 - INFO - 🔧 [14:13:54] Iniciando configuração do driver
+2025-11-04 14:13:54,987 - INFO - 🔧 [14:13:54] Procurando navegadores Chrome/Chromium
+2025-11-04 14:13:54,989 - INFO - 🔧 [14:13:54] Paths do Chrome verificados: 4
+2025-11-04 14:13:54,992 - INFO - 🔧 [14:13:54] Paths do Chromium verificados: 2
+2025-11-04 14:13:55,240 - INFO - ✅ [14:13:55] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:13:55,471 - INFO - ✅ [14:13:55] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:13:55,472 - INFO - 🔧 [14:13:55] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:13:55,472 - INFO - 🔧 [14:13:55] Configurando ChromeDriver
+2025-11-04 14:13:55,473 - INFO - ✅ [14:13:55] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 14:13:55,474 - INFO - 🔧 [14:13:55] Criando instância do WebDriver
+2025-11-04 14:13:56,966 - INFO - ✅ [14:13:56] Chromium inicializado - Tempo: 1.98s
+2025-11-04 14:13:56,967 - INFO - 🔧 [14:13:56] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:13:56,968 - INFO - 🔧 [14:13:56] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:13:56,969 - INFO - ✅ [14:13:56] URL validada
+2025-11-04 14:13:56,970 - INFO - 🔧 [14:13:56] Carregando página com Chromium
+2025-11-04 14:14:05,312 - INFO - 127.0.0.1 - - [04/Nov/2025 14:14:05] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:14:09,683 - INFO - 🔧 [14:14:09] Página carregada
+2025-11-04 14:14:09,684 - INFO - 🔧 [14:14:09] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 14:14:09,704 - INFO - ✅ [14:14:09] Página carregada completamente
+2025-11-04 14:14:09,704 - INFO - 🔧 [14:14:09] Aguardando conteúdo dinâmico
+2025-11-04 14:14:15,313 - INFO - 127.0.0.1 - - [04/Nov/2025 14:14:15] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:14:17,735 - INFO - 🔧 [14:14:17] Scroll executado para carregar conteúdo
+2025-11-04 14:14:17,760 - INFO - ✅ [14:14:17] HTML capturado - Tamanho: 97752 caracteres
+2025-11-04 14:14:17,760 - INFO - 🔧 [14:14:17] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:14:17,761 - INFO - 🔧 [14:14:17] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:14:17,762 - INFO - 🔧 [14:14:17] Limpando HTML de tags não essenciais
+2025-11-04 14:14:17,769 - INFO - ✅ [14:14:17] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-04 14:14:17,771 - INFO - 🔧 [14:14:17] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 14:14:17,773 - INFO - 🔧 [14:14:17] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-04 14:14:17,774 - INFO - ✅ [14:14:17] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-04 14:14:18,037 - INFO - 127.0.0.1 - - [04/Nov/2025 14:14:18] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:14:19,776 - INFO - 🔧 [14:14:19] Parser encontrado, executando...
+2025-11-04 14:14:19,776 - INFO - 🔧 [14:14:19] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 14:14:19,777 - INFO - 🔧 [14:14:19] Iniciando subprocesso do parser
+2025-11-04 14:14:22,279 - INFO - ❌ [14:14:22] Erro no processo do parser - Detalhes: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+ERROR in API 
+2025-11-04 14:14:22,280 - INFO - ❌ [14:14:22] Extração falhou - Tempo decorrido: 25.31s, Erro: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+ERROR in API call: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+ERROR in processing: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+ERROR: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 252, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 246, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+
+2025-11-04 14:14:22,292 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+ERROR in API call: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+ERROR in processing: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+ERROR: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 252, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 246, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+
+
+2025-11-04 14:14:22,294 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar, Erro: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+ERROR in API call: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+ERROR in processing: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+ERROR: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 252, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 246, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+
+2025-11-04 14:14:22,301 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 583, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+ERROR in API call: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+ERROR in processing: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+ERROR: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 252, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 246, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 231, in process_html_with_ai
+    response_text = self.call_groq_api(client, html_content)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 124, in call_groq_api
+    completion = client.chat.completions.create(
+        model="llama-3.1-70b-versatile",
+    ...<25 lines>...
+        stream=False,
+    )
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 464, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\André\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+
+
+2025-11-04 14:14:22,303 - INFO - 🔧 [14:14:22] Fechando driver
+2025-11-04 14:14:24,461 - INFO - ✅ [14:14:24] Chromium fechado com sucesso - Tempo de vida: 29.47s
+2025-11-04 14:21:30,126 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:21:30,599 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-04 14:21:31,027 - INFO -  * Restarting with stat
+2025-11-04 14:21:32,646 - WARNING -  * Debugger is active!
+2025-11-04 14:21:32,652 - INFO -  * Debugger PIN: 433-029-737
+2025-11-04 14:21:32,942 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:21:32,946 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:21:46,630 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:46] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-04 14:21:46,876 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:46] "POST /process HTTP/1.1" 200 -
+2025-11-04 14:21:46,877 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:21:46,877 - INFO - 🔧 [14:21:46] Iniciando configuração do driver
+2025-11-04 14:21:46,878 - INFO - 🔧 [14:21:46] Procurando navegadores Chrome/Chromium
+2025-11-04 14:21:46,879 - INFO - 🔧 [14:21:46] Paths do Chrome verificados: 4
+2025-11-04 14:21:46,880 - INFO - 🔧 [14:21:46] Paths do Chromium verificados: 2
+2025-11-04 14:21:47,089 - INFO - ✅ [14:21:47] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:21:47,296 - INFO - ✅ [14:21:47] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:21:47,297 - INFO - 🔧 [14:21:47] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-04 14:21:47,297 - INFO - 🔧 [14:21:47] Configurando ChromeDriver
+2025-11-04 14:21:47,298 - INFO - ✅ [14:21:47] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-04 14:21:47,299 - INFO - 🔧 [14:21:47] Criando instância do WebDriver
+2025-11-04 14:21:49,357 - INFO - ✅ [14:21:49] Chromium inicializado - Tempo: 2.48s
+2025-11-04 14:21:49,358 - INFO - 🔧 [14:21:49] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:21:49,359 - INFO - 🔧 [14:21:49] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-04 14:21:49,360 - INFO - ✅ [14:21:49] URL validada
+2025-11-04 14:21:49,361 - INFO - 🔧 [14:21:49] Carregando página com Chromium
+2025-11-04 14:21:56,030 - INFO - 🔧 [14:21:56] Página carregada
+2025-11-04 14:21:56,030 - INFO - 🔧 [14:21:56] Aguardando carregamento da página - Timeout: 45s
+2025-11-04 14:21:56,051 - INFO - ✅ [14:21:56] Página carregada completamente
+2025-11-04 14:21:56,051 - INFO - 🔧 [14:21:56] Aguardando conteúdo dinâmico
+2025-11-04 14:21:57,378 - INFO - 127.0.0.1 - - [04/Nov/2025 14:21:57] "GET /process-status HTTP/1.1" 200 -
+2025-11-04 14:22:04,071 - INFO - 🔧 [14:22:04] Scroll executado para carregar conteúdo
+2025-11-04 14:22:04,086 - INFO - ✅ [14:22:04] HTML capturado - Tamanho: 57434 caracteres
+2025-11-04 14:22:04,087 - INFO - 🔧 [14:22:04] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:22:04,087 - INFO - 🔧 [14:22:04] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:22:04,088 - INFO - 🔧 [14:22:04] Limpando HTML de tags não essenciais
+2025-11-04 14:22:04,092 - INFO - ✅ [14:22:04] HTML limpo - Redução: 36,868 bytes (64.2%) - De: 57,434 para 20,566 caracteres
+2025-11-04 14:22:04,093 - INFO - 🔧 [14:22:04] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-04 14:22:04,095 - INFO - 🔧 [14:22:04] Arquivo escrito - Tamanho: 20566 caracteres
+2025-11-04 14:22:04,096 - INFO - ✅ [14:22:04] HTML salvo com sucesso - Tamanho do arquivo: 20742 bytes
+2025-11-04 14:22:04,386 - INFO - 127.0.0.1 - - [04/Nov/2025 14:22:04] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:22:06,097 - INFO - 🔧 [14:22:06] Parser encontrado, executando...
+2025-11-04 14:22:06,098 - INFO - 🔧 [14:22:06] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-04 14:22:06,099 - INFO - 🔧 [14:22:06] Iniciando subprocesso do parser
+2025-11-04 14:22:08,737 - INFO - ✅ [14:22:08] Parser executado com sucesso - Tempo: 2.64s
+2025-11-04 14:22:08,738 - INFO - 🔧 [14:22:08] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-04 14:22:08,738 - INFO - ✅ [14:22:08] Extração concluída com sucesso - Tempo total: 19.38s
+2025-11-04 14:22:08,740 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-04 14:22:08,741 - INFO - 🔧 [14:22:08] Fechando driver
+2025-11-04 14:22:09,167 - INFO - 127.0.0.1 - - [04/Nov/2025 14:22:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:22:10,969 - INFO - ✅ [14:22:10] Chromium fechado com sucesso - Tempo de vida: 24.09s
+2025-11-04 14:22:14,554 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-04 14:22:15,117 - INFO - 127.0.0.1 - - [04/Nov/2025 14:22:15] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:23:09,017 - INFO - 127.0.0.1 - - [04/Nov/2025 14:23:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:23:26,190 - INFO - 127.0.0.1 - - [04/Nov/2025 14:23:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-04 14:24:59,623 - INFO - 127.0.0.1 - - [04/Nov/2025 14:24:59] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:32:44,285 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.5.11:5000
+2025-11-06 12:32:44,286 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-06 12:32:44,289 - INFO -  * Restarting with stat
+2025-11-06 12:32:45,318 - WARNING -  * Debugger is active!
+2025-11-06 12:32:45,327 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:32:58,699 - INFO - 127.0.0.1 - - [06/Nov/2025 12:32:58] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:33:04,114 - INFO - 127.0.0.1 - - [06/Nov/2025 12:33:04] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:33:04,421 - INFO - 127.0.0.1 - - [06/Nov/2025 12:33:04] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:33:04,423 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:33:04,424 - INFO - 🔧 [12:33:04] Iniciando configuração do driver
+2025-11-06 12:33:04,425 - INFO - 🔧 [12:33:04] Procurando navegadores Chrome/Chromium
+2025-11-06 12:33:04,427 - INFO - 🔧 [12:33:04] Paths do Chrome verificados: 4
+2025-11-06 12:33:04,428 - INFO - 🔧 [12:33:04] Paths do Chromium verificados: 2
+2025-11-06 12:33:04,657 - INFO - ✅ [12:33:04] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:33:04,840 - INFO - ✅ [12:33:04] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:33:04,841 - INFO - 🔧 [12:33:04] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:33:04,842 - INFO - 🔧 [12:33:04] Configurando ChromeDriver
+2025-11-06 12:33:04,843 - INFO - ✅ [12:33:04] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:33:04,843 - INFO - 🔧 [12:33:04] Criando instância do WebDriver
+2025-11-06 12:33:06,482 - INFO - ✅ [12:33:06] Chromium inicializado - Tempo: 2.06s
+2025-11-06 12:33:06,483 - INFO - 🔧 [12:33:06] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:33:06,483 - INFO - 🔧 [12:33:06] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:33:06,484 - INFO - ✅ [12:33:06] URL validada
+2025-11-06 12:33:06,484 - INFO - 🔧 [12:33:06] Carregando página com Chromium
+2025-11-06 12:33:12,487 - INFO - 🔧 [12:33:12] Página carregada
+2025-11-06 12:33:12,488 - INFO - 🔧 [12:33:12] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:33:12,507 - INFO - ✅ [12:33:12] Página carregada completamente
+2025-11-06 12:33:12,508 - INFO - 🔧 [12:33:12] Aguardando conteúdo dinâmico
+2025-11-06 12:33:14,443 - INFO - 127.0.0.1 - - [06/Nov/2025 12:33:14] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:33:20,525 - INFO - 🔧 [12:33:20] Scroll executado para carregar conteúdo
+2025-11-06 12:33:20,575 - INFO - ✅ [12:33:20] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 12:33:20,575 - INFO - 🔧 [12:33:20] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:33:20,576 - INFO - 🔧 [12:33:20] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:33:20,576 - INFO - 🔧 [12:33:20] Limpando HTML de tags não essenciais
+2025-11-06 12:33:20,581 - INFO - ✅ [12:33:20] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 12:33:20,581 - INFO - 🔧 [12:33:20] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:33:20,583 - INFO - 🔧 [12:33:20] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:33:20,584 - INFO - ✅ [12:33:20] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:33:21,124 - INFO - 127.0.0.1 - - [06/Nov/2025 12:33:21] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:33:22,586 - INFO - 🔧 [12:33:22] Parser encontrado, executando...
+2025-11-06 12:33:22,586 - INFO - 🔧 [12:33:22] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:33:22,587 - INFO - 🔧 [12:33:22] Iniciando subprocesso do parser
+2025-11-06 12:33:25,625 - INFO - ❌ [12:33:25] Erro no processo do parser - Detalhes: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+DEBUG: API re
+2025-11-06 12:33:25,627 - INFO - ❌ [12:33:25] Extração falhou - Tempo decorrido: 19.14s, Erro: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+DEBUG: API response received: 910 characters
+DEBUG: Validating and saving JSON...
+ERROR: Invalid JSON: Expecting value: line 1 column 1 (char 0)
+ERROR in processing: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+ERROR: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 240, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 234, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+
+2025-11-06 12:33:25,642 - ERROR - Exception in fetch_rendered_html: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+DEBUG: API response received: 910 characters
+DEBUG: Validating and saving JSON...
+ERROR: Invalid JSON: Expecting value: line 1 column 1 (char 0)
+ERROR in processing: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+ERROR: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 240, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 234, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+
+
+2025-11-06 12:33:25,644 - ERROR - ❌ EXTRAÇÃO FALHOU - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar, Erro: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+DEBUG: API response received: 910 characters
+DEBUG: Validating and saving JSON...
+ERROR: Invalid JSON: Expecting value: line 1 column 1 (char 0)
+ERROR in processing: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+ERROR: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 240, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 234, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+
+2025-11-06 12:33:25,650 - ERROR - Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 444, in call_parser
+    result = subprocess.run(
+        [sys.executable, str(parser_script)],
+    ...<5 lines>...
+        errors='ignore'
+    )
+  File "C:\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 583, in fetch_rendered_html
+    result = extractor.fetch_rendered_html(url)
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 548, in fetch_rendered_html
+    self.call_parser(parser_script)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\scraper.py", line 471, in call_parser
+    raise ParserExecutionError(f"Erro na execução do parser: {error_msg}")
+scraper.scraper.ParserExecutionError: Erro na execução do parser: DEBUG: Parser started
+DEBUG: HTML path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: JSON path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+DEBUG: HTML file exists: True
+DEBUG: Starting HTML processing...
+DEBUG: Reading HTML from: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+DEBUG: HTML size: 60883 characters
+DEBUG: API Key found: True
+DEBUG: Calling Groq API...
+DEBUG: API response received: 910 characters
+DEBUG: Validating and saving JSON...
+ERROR: Invalid JSON: Expecting value: line 1 column 1 (char 0)
+ERROR in processing: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+ERROR: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+TRACEBACK: Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 169, in validate_and_save_json
+    summary_data = json.loads(json_text)
+  File "C:\Python313\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 240, in <module>
+    result = process_html_with_ai()
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 234, in process_html_with_ai
+    return parser.process_html_with_ai()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 221, in process_html_with_ai
+    self.validate_and_save_json(clean_json)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py", line 206, in validate_and_save_json
+    raise InvalidJSONResponseError(f"Resposta não é um JSON válido: {str(e)}")
+InvalidJSONResponseError: Resposta não é um JSON válido: Expecting value: line 1 column 1 (char 0)
+
+
+
+2025-11-06 12:33:25,653 - INFO - 🔧 [12:33:25] Fechando driver
+2025-11-06 12:33:26,073 - INFO - 127.0.0.1 - - [06/Nov/2025 12:33:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:33:27,883 - INFO - ✅ [12:33:27] Chromium fechado com sucesso - Tempo de vida: 23.46s
+2025-11-06 12:35:02,615 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:02] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:02,908 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:35:03,091 - INFO -  * Restarting with stat
+2025-11-06 12:35:04,092 - WARNING -  * Debugger is active!
+2025-11-06 12:35:04,095 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:35:04,281 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:04] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:11,767 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:11] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:12,782 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:35:12,944 - INFO -  * Restarting with stat
+2025-11-06 12:35:14,054 - WARNING -  * Debugger is active!
+2025-11-06 12:35:14,059 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:35:14,254 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:14] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:19,007 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:19] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:35:19,325 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:19] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:35:19,325 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:35:19,326 - INFO - 🔧 [12:35:19] Iniciando configuração do driver
+2025-11-06 12:35:19,327 - INFO - 🔧 [12:35:19] Procurando navegadores Chrome/Chromium
+2025-11-06 12:35:19,327 - INFO - 🔧 [12:35:19] Paths do Chrome verificados: 4
+2025-11-06 12:35:19,329 - INFO - 🔧 [12:35:19] Paths do Chromium verificados: 2
+2025-11-06 12:35:19,512 - INFO - ✅ [12:35:19] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:35:19,718 - INFO - ✅ [12:35:19] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:35:19,718 - INFO - 🔧 [12:35:19] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:35:19,719 - INFO - 🔧 [12:35:19] Configurando ChromeDriver
+2025-11-06 12:35:19,721 - INFO - ✅ [12:35:19] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:35:19,721 - INFO - 🔧 [12:35:19] Criando instância do WebDriver
+2025-11-06 12:35:20,844 - INFO - ✅ [12:35:20] Chromium inicializado - Tempo: 1.52s
+2025-11-06 12:35:20,844 - INFO - 🔧 [12:35:20] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:35:20,845 - INFO - 🔧 [12:35:20] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:35:20,845 - INFO - ✅ [12:35:20] URL validada
+2025-11-06 12:35:20,845 - INFO - 🔧 [12:35:20] Carregando página com Chromium
+2025-11-06 12:35:28,498 - INFO - 🔧 [12:35:28] Página carregada
+2025-11-06 12:35:28,499 - INFO - 🔧 [12:35:28] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:35:28,519 - INFO - ✅ [12:35:28] Página carregada completamente
+2025-11-06 12:35:28,520 - INFO - 🔧 [12:35:28] Aguardando conteúdo dinâmico
+2025-11-06 12:35:29,642 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:29] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:35:36,534 - INFO - 🔧 [12:35:36] Scroll executado para carregar conteúdo
+2025-11-06 12:35:36,547 - INFO - ✅ [12:35:36] HTML capturado - Tamanho: 97754 caracteres
+2025-11-06 12:35:36,548 - INFO - 🔧 [12:35:36] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:35:36,548 - INFO - 🔧 [12:35:36] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:35:36,549 - INFO - 🔧 [12:35:36] Limpando HTML de tags não essenciais
+2025-11-06 12:35:36,555 - INFO - ✅ [12:35:36] HTML limpo - Redução: 36,871 bytes (37.7%) - De: 97,754 para 60,883 caracteres
+2025-11-06 12:35:36,556 - INFO - 🔧 [12:35:36] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:35:36,558 - INFO - 🔧 [12:35:36] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:35:36,558 - INFO - ✅ [12:35:36] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:35:37,107 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:37] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:38,560 - INFO - 🔧 [12:35:38] Parser encontrado, executando...
+2025-11-06 12:35:38,561 - INFO - 🔧 [12:35:38] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:35:38,561 - INFO - 🔧 [12:35:38] Iniciando subprocesso do parser
+2025-11-06 12:35:40,854 - INFO - ✅ [12:35:40] Parser executado com sucesso - Tempo: 2.29s
+2025-11-06 12:35:40,854 - INFO - 🔧 [12:35:40] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 12:35:40,854 - INFO - ✅ [12:35:40] Extração concluída com sucesso - Tempo total: 20.01s
+2025-11-06 12:35:40,855 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:35:40,855 - INFO - 🔧 [12:35:40] Fechando driver
+2025-11-06 12:35:40,967 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:40] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:35:43,037 - INFO - ✅ [12:35:43] Chromium fechado com sucesso - Tempo de vida: 23.71s
+2025-11-06 12:35:46,249 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:35:46,812 - INFO - 127.0.0.1 - - [06/Nov/2025 12:35:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:20,813 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:20] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:20,899 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:39:21,232 - INFO -  * Restarting with stat
+2025-11-06 12:39:22,500 - WARNING -  * Debugger is active!
+2025-11-06 12:39:22,505 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:39:22,734 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:22] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:29,672 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:29] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:30,218 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:39:30,385 - INFO -  * Restarting with stat
+2025-11-06 12:39:31,693 - WARNING -  * Debugger is active!
+2025-11-06 12:39:31,701 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:39:31,997 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:31] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:33,127 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:33] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:33,358 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:39:33,522 - INFO -  * Restarting with stat
+2025-11-06 12:39:34,756 - WARNING -  * Debugger is active!
+2025-11-06 12:39:34,763 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:39:34,982 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:34] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:36,397 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:39:36,547 - INFO -  * Restarting with stat
+2025-11-06 12:39:37,643 - WARNING -  * Debugger is active!
+2025-11-06 12:39:37,648 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:39:37,875 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:37] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:39,508 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:40,424 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\scraper\\ai_parser.py', reloading
+2025-11-06 12:39:40,623 - INFO -  * Restarting with stat
+2025-11-06 12:39:41,800 - WARNING -  * Debugger is active!
+2025-11-06 12:39:41,804 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:39:42,004 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:42] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:44,734 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:44] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:39:45,048 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:45] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:39:45,049 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:39:45,049 - INFO - 🔧 [12:39:45] Iniciando configuração do driver
+2025-11-06 12:39:45,050 - INFO - 🔧 [12:39:45] Procurando navegadores Chrome/Chromium
+2025-11-06 12:39:45,051 - INFO - 🔧 [12:39:45] Paths do Chrome verificados: 4
+2025-11-06 12:39:45,051 - INFO - 🔧 [12:39:45] Paths do Chromium verificados: 2
+2025-11-06 12:39:45,285 - INFO - ✅ [12:39:45] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:39:45,461 - INFO - ✅ [12:39:45] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:39:45,462 - INFO - 🔧 [12:39:45] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:39:45,462 - INFO - 🔧 [12:39:45] Configurando ChromeDriver
+2025-11-06 12:39:45,463 - INFO - ✅ [12:39:45] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:39:45,464 - INFO - 🔧 [12:39:45] Criando instância do WebDriver
+2025-11-06 12:39:46,597 - INFO - ✅ [12:39:46] Chromium inicializado - Tempo: 1.55s
+2025-11-06 12:39:46,598 - INFO - 🔧 [12:39:46] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:39:46,598 - INFO - 🔧 [12:39:46] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:39:46,599 - INFO - ✅ [12:39:46] URL validada
+2025-11-06 12:39:46,599 - INFO - 🔧 [12:39:46] Carregando página com Chromium
+2025-11-06 12:39:49,067 - INFO - 🔧 [12:39:49] Página carregada
+2025-11-06 12:39:49,068 - INFO - 🔧 [12:39:49] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:39:49,086 - INFO - ✅ [12:39:49] Página carregada completamente
+2025-11-06 12:39:49,086 - INFO - 🔧 [12:39:49] Aguardando conteúdo dinâmico
+2025-11-06 12:39:55,375 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:55] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:39:57,100 - INFO - 🔧 [12:39:57] Scroll executado para carregar conteúdo
+2025-11-06 12:39:57,113 - INFO - ✅ [12:39:57] HTML capturado - Tamanho: 97754 caracteres
+2025-11-06 12:39:57,114 - INFO - 🔧 [12:39:57] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:39:57,115 - INFO - 🔧 [12:39:57] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:39:57,116 - INFO - 🔧 [12:39:57] Limpando HTML de tags não essenciais
+2025-11-06 12:39:57,120 - INFO - ✅ [12:39:57] HTML limpo - Redução: 36,871 bytes (37.7%) - De: 97,754 para 60,883 caracteres
+2025-11-06 12:39:57,121 - INFO - 🔧 [12:39:57] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:39:57,123 - INFO - 🔧 [12:39:57] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:39:57,123 - INFO - ✅ [12:39:57] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:39:57,660 - INFO - 127.0.0.1 - - [06/Nov/2025 12:39:57] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:39:59,124 - INFO - 🔧 [12:39:59] Parser encontrado, executando...
+2025-11-06 12:39:59,125 - INFO - 🔧 [12:39:59] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:39:59,125 - INFO - 🔧 [12:39:59] Iniciando subprocesso do parser
+2025-11-06 12:40:02,413 - INFO - ✅ [12:40:02] Parser executado com sucesso - Tempo: 3.29s
+2025-11-06 12:40:02,414 - INFO - 🔧 [12:40:02] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 12:40:02,414 - INFO - ✅ [12:40:02] Extração concluída com sucesso - Tempo total: 15.82s
+2025-11-06 12:40:02,415 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:40:02,415 - INFO - 🔧 [12:40:02] Fechando driver
+2025-11-06 12:40:02,522 - INFO - 127.0.0.1 - - [06/Nov/2025 12:40:02] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:40:04,593 - INFO - ✅ [12:40:04] Chromium fechado com sucesso - Tempo de vida: 19.54s
+2025-11-06 12:40:09,270 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:40:09,811 - INFO - 127.0.0.1 - - [06/Nov/2025 12:40:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:41:38,440 - INFO - 127.0.0.1 - - [06/Nov/2025 12:41:38] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:45:29,851 - INFO - 127.0.0.1 - - [06/Nov/2025 12:45:29] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:45:31,376 - INFO - 127.0.0.1 - - [06/Nov/2025 12:45:31] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:45:32,761 - INFO - 127.0.0.1 - - [06/Nov/2025 12:45:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:45:35,210 - INFO - 127.0.0.1 - - [06/Nov/2025 12:45:35] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:46:05,393 - INFO - 127.0.0.1 - - [06/Nov/2025 12:46:05] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:46:05,649 - INFO - 127.0.0.1 - - [06/Nov/2025 12:46:05] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:46:44,627 - INFO - 127.0.0.1 - - [06/Nov/2025 12:46:44] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:46:45,422 - INFO - 127.0.0.1 - - [06/Nov/2025 12:46:45] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:47:11,734 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:11] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:47:12,414 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:12] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:47:24,609 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:24] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:47:50,850 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:50] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:47:51,100 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:51] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:47:51,101 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:47:51,102 - INFO - 🔧 [12:47:51] Iniciando configuração do driver
+2025-11-06 12:47:51,102 - INFO - 🔧 [12:47:51] Procurando navegadores Chrome/Chromium
+2025-11-06 12:47:51,103 - INFO - 🔧 [12:47:51] Paths do Chrome verificados: 4
+2025-11-06 12:47:51,104 - INFO - 🔧 [12:47:51] Paths do Chromium verificados: 2
+2025-11-06 12:47:51,337 - INFO - ✅ [12:47:51] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:47:51,572 - INFO - ✅ [12:47:51] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:47:51,573 - INFO - 🔧 [12:47:51] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:47:51,573 - INFO - 🔧 [12:47:51] Configurando ChromeDriver
+2025-11-06 12:47:51,574 - INFO - ✅ [12:47:51] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:47:51,575 - INFO - 🔧 [12:47:51] Criando instância do WebDriver
+2025-11-06 12:47:53,313 - INFO - ✅ [12:47:53] Chromium inicializado - Tempo: 2.21s
+2025-11-06 12:47:53,313 - INFO - 🔧 [12:47:53] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:47:53,314 - INFO - 🔧 [12:47:53] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:47:53,314 - INFO - ✅ [12:47:53] URL validada
+2025-11-06 12:47:53,314 - INFO - 🔧 [12:47:53] Carregando página com Chromium
+2025-11-06 12:47:56,423 - INFO - 127.0.0.1 - - [06/Nov/2025 12:47:56] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:47:59,181 - INFO - 🔧 [12:47:59] Página carregada
+2025-11-06 12:47:59,181 - INFO - 🔧 [12:47:59] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:47:59,224 - INFO - ✅ [12:47:59] Página carregada completamente
+2025-11-06 12:47:59,239 - INFO - 🔧 [12:47:59] Aguardando conteúdo dinâmico
+2025-11-06 12:48:01,124 - INFO - 127.0.0.1 - - [06/Nov/2025 12:48:01] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:48:06,426 - INFO - 127.0.0.1 - - [06/Nov/2025 12:48:06] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:48:07,302 - INFO - 🔧 [12:48:07] Scroll executado para carregar conteúdo
+2025-11-06 12:48:07,317 - INFO - ✅ [12:48:07] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 12:48:07,318 - INFO - 🔧 [12:48:07] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:48:07,319 - INFO - 🔧 [12:48:07] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:48:07,319 - INFO - 🔧 [12:48:07] Limpando HTML de tags não essenciais
+2025-11-06 12:48:07,324 - INFO - ✅ [12:48:07] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 12:48:07,325 - INFO - 🔧 [12:48:07] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:48:07,328 - INFO - 🔧 [12:48:07] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:48:07,330 - INFO - ✅ [12:48:07] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:48:07,684 - INFO - 127.0.0.1 - - [06/Nov/2025 12:48:07] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:48:09,331 - INFO - 🔧 [12:48:09] Parser encontrado, executando...
+2025-11-06 12:48:09,331 - INFO - 🔧 [12:48:09] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:48:09,332 - INFO - 🔧 [12:48:09] Iniciando subprocesso do parser
+2025-11-06 12:48:14,366 - INFO - ✅ [12:48:14] Parser executado com sucesso - Tempo: 5.03s
+2025-11-06 12:48:14,368 - INFO - 🔧 [12:48:14] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 12:48:14,369 - INFO - ✅ [12:48:14] Extração concluída com sucesso - Tempo total: 21.06s
+2025-11-06 12:48:14,479 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:48:14,480 - INFO - 🔧 [12:48:14] Fechando driver
+2025-11-06 12:48:14,913 - INFO - 127.0.0.1 - - [06/Nov/2025 12:48:14] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:48:16,713 - INFO - ✅ [12:48:16] Chromium fechado com sucesso - Tempo de vida: 25.61s
+2025-11-06 12:48:20,562 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:48:20,874 - INFO - 127.0.0.1 - - [06/Nov/2025 12:48:20] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:49:03,343 - INFO - 127.0.0.1 - - [06/Nov/2025 12:49:03] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:49:03,823 - INFO - 127.0.0.1 - - [06/Nov/2025 12:49:03] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:49:04,721 - INFO - 127.0.0.1 - - [06/Nov/2025 12:49:04] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:06,295 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:06] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:06,446 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 12:50:06,943 - INFO -  * Restarting with stat
+2025-11-06 12:50:08,588 - WARNING -  * Debugger is active!
+2025-11-06 12:50:08,593 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:50:08,901 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:08,905 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:08,964 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:10,461 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 12:50:10,883 - INFO -  * Restarting with stat
+2025-11-06 12:50:12,438 - WARNING -  * Debugger is active!
+2025-11-06 12:50:12,445 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 12:50:12,708 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:12] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:50:12,711 - INFO - 127.0.0.1 - - [06/Nov/2025 12:50:12] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:51:05,528 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:05] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:51:05,792 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:05] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:51:05,793 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:51:05,794 - INFO - 🔧 [12:51:05] Iniciando configuração do driver
+2025-11-06 12:51:05,795 - INFO - 🔧 [12:51:05] Procurando navegadores Chrome/Chromium
+2025-11-06 12:51:05,795 - INFO - 🔧 [12:51:05] Paths do Chrome verificados: 4
+2025-11-06 12:51:05,796 - INFO - 🔧 [12:51:05] Paths do Chromium verificados: 2
+2025-11-06 12:51:06,012 - INFO - ✅ [12:51:06] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:51:06,229 - INFO - ✅ [12:51:06] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:51:06,229 - INFO - 🔧 [12:51:06] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:51:06,230 - INFO - 🔧 [12:51:06] Configurando ChromeDriver
+2025-11-06 12:51:06,232 - INFO - ✅ [12:51:06] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:51:06,232 - INFO - 🔧 [12:51:06] Criando instância do WebDriver
+2025-11-06 12:51:07,432 - INFO - ✅ [12:51:07] Chromium inicializado - Tempo: 1.64s
+2025-11-06 12:51:07,433 - INFO - 🔧 [12:51:07] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:51:07,433 - INFO - 🔧 [12:51:07] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:51:07,433 - INFO - ✅ [12:51:07] URL validada
+2025-11-06 12:51:07,434 - INFO - 🔧 [12:51:07] Carregando página com Chromium
+2025-11-06 12:51:11,121 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:11] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:51:13,414 - INFO - 🔧 [12:51:13] Página carregada
+2025-11-06 12:51:13,415 - INFO - 🔧 [12:51:13] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:51:13,428 - INFO - ✅ [12:51:13] Página carregada completamente
+2025-11-06 12:51:13,429 - INFO - 🔧 [12:51:13] Aguardando conteúdo dinâmico
+2025-11-06 12:51:15,811 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:15] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:51:21,119 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:21] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:51:21,444 - INFO - 🔧 [12:51:21] Scroll executado para carregar conteúdo
+2025-11-06 12:51:21,456 - INFO - ✅ [12:51:21] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 12:51:21,456 - INFO - 🔧 [12:51:21] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:51:21,457 - INFO - 🔧 [12:51:21] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:51:21,457 - INFO - 🔧 [12:51:21] Limpando HTML de tags não essenciais
+2025-11-06 12:51:21,463 - INFO - ✅ [12:51:21] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 12:51:21,464 - INFO - 🔧 [12:51:21] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:51:21,466 - INFO - 🔧 [12:51:21] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:51:21,467 - INFO - ✅ [12:51:21] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:51:21,749 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:21] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:51:23,468 - INFO - 🔧 [12:51:23] Parser encontrado, executando...
+2025-11-06 12:51:23,468 - INFO - 🔧 [12:51:23] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:51:23,469 - INFO - 🔧 [12:51:23] Iniciando subprocesso do parser
+2025-11-06 12:51:26,487 - INFO - ✅ [12:51:26] Parser executado com sucesso - Tempo: 3.02s
+2025-11-06 12:51:26,488 - INFO - 🔧 [12:51:26] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 12:51:26,489 - INFO - ✅ [12:51:26] Extração concluída com sucesso - Tempo total: 19.06s
+2025-11-06 12:51:26,489 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:51:26,489 - INFO - 🔧 [12:51:26] Fechando driver
+2025-11-06 12:51:26,944 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:51:28,717 - INFO - ✅ [12:51:28] Chromium fechado com sucesso - Tempo de vida: 22.92s
+2025-11-06 12:51:33,201 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:51:33,505 - INFO - 127.0.0.1 - - [06/Nov/2025 12:51:33] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:55:47,162 - INFO - 127.0.0.1 - - [06/Nov/2025 12:55:47] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:55:47,443 - INFO - 127.0.0.1 - - [06/Nov/2025 12:55:47] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:55:49,229 - INFO - 127.0.0.1 - - [06/Nov/2025 12:55:49] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:55:49,947 - INFO - 127.0.0.1 - - [06/Nov/2025 12:55:49] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:55:54,464 - INFO - 127.0.0.1 - - [06/Nov/2025 12:55:54] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:17,478 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:17] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:21,774 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:21] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:33,786 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:33] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:34,207 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:34] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:35,392 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:35] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:56,907 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:56] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:56:58,019 - INFO - 127.0.0.1 - - [06/Nov/2025 12:56:58] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:02,721 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:02] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:18,752 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:18] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:19,666 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:19] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:32,767 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:32] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:39,147 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:39,848 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:48,903 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:48] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:50,457 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:50] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:57:53,303 - INFO - 127.0.0.1 - - [06/Nov/2025 12:57:53] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:58:07,543 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:07] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 12:58:07,811 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:07] "POST /process HTTP/1.1" 200 -
+2025-11-06 12:58:07,811 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:58:07,812 - INFO - 🔧 [12:58:07] Iniciando configuração do driver
+2025-11-06 12:58:07,812 - INFO - 🔧 [12:58:07] Procurando navegadores Chrome/Chromium
+2025-11-06 12:58:07,813 - INFO - 🔧 [12:58:07] Paths do Chrome verificados: 4
+2025-11-06 12:58:07,814 - INFO - 🔧 [12:58:07] Paths do Chromium verificados: 2
+2025-11-06 12:58:08,010 - INFO - ✅ [12:58:08] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:58:08,192 - INFO - ✅ [12:58:08] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:58:08,193 - INFO - 🔧 [12:58:08] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 12:58:08,193 - INFO - 🔧 [12:58:08] Configurando ChromeDriver
+2025-11-06 12:58:08,194 - INFO - ✅ [12:58:08] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 12:58:08,194 - INFO - 🔧 [12:58:08] Criando instância do WebDriver
+2025-11-06 12:58:09,349 - INFO - ✅ [12:58:09] Chromium inicializado - Tempo: 1.54s
+2025-11-06 12:58:09,349 - INFO - 🔧 [12:58:09] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:58:09,350 - INFO - 🔧 [12:58:09] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 12:58:09,350 - INFO - ✅ [12:58:09] URL validada
+2025-11-06 12:58:09,350 - INFO - 🔧 [12:58:09] Carregando página com Chromium
+2025-11-06 12:58:13,136 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:13] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:58:16,459 - INFO - 🔧 [12:58:16] Página carregada
+2025-11-06 12:58:16,459 - INFO - 🔧 [12:58:16] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 12:58:16,479 - INFO - ✅ [12:58:16] Página carregada completamente
+2025-11-06 12:58:16,480 - INFO - 🔧 [12:58:16] Aguardando conteúdo dinâmico
+2025-11-06 12:58:17,830 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:17] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:58:23,146 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:23] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 12:58:24,493 - INFO - 🔧 [12:58:24] Scroll executado para carregar conteúdo
+2025-11-06 12:58:24,504 - INFO - ✅ [12:58:24] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 12:58:24,504 - INFO - 🔧 [12:58:24] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:58:24,505 - INFO - 🔧 [12:58:24] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:58:24,505 - INFO - 🔧 [12:58:24] Limpando HTML de tags não essenciais
+2025-11-06 12:58:24,510 - INFO - ✅ [12:58:24] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 12:58:24,511 - INFO - 🔧 [12:58:24] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 12:58:24,513 - INFO - 🔧 [12:58:24] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 12:58:24,514 - INFO - ✅ [12:58:24] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 12:58:24,820 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:24] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:58:26,515 - INFO - 🔧 [12:58:26] Parser encontrado, executando...
+2025-11-06 12:58:26,515 - INFO - 🔧 [12:58:26] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 12:58:26,516 - INFO - 🔧 [12:58:26] Iniciando subprocesso do parser
+2025-11-06 12:58:29,998 - INFO - ✅ [12:58:29] Parser executado com sucesso - Tempo: 3.48s
+2025-11-06 12:58:29,999 - INFO - 🔧 [12:58:29] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 12:58:30,000 - INFO - ✅ [12:58:30] Extração concluída com sucesso - Tempo total: 20.65s
+2025-11-06 12:58:30,001 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 12:58:30,002 - INFO - 🔧 [12:58:30] Fechando driver
+2025-11-06 12:58:30,518 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 12:58:32,258 - INFO - ✅ [12:58:32] Chromium fechado com sucesso - Tempo de vida: 24.45s
+2025-11-06 12:58:36,576 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:58:36,963 - INFO - 127.0.0.1 - - [06/Nov/2025 12:58:36] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:12,864 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:12] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:14,125 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:14] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:15,681 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:15] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:26,716 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:26] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:28,557 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:28] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:29,663 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:29] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:00:46,973 - INFO - 127.0.0.1 - - [06/Nov/2025 13:00:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:04:37,231 - INFO - 127.0.0.1 - - [06/Nov/2025 13:04:37] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:04:38,095 - INFO - 127.0.0.1 - - [06/Nov/2025 13:04:38] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:04:56,613 - INFO - 127.0.0.1 - - [06/Nov/2025 13:04:56] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:04:56,962 - INFO - 127.0.0.1 - - [06/Nov/2025 13:04:56] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:05:04,382 - INFO - 127.0.0.1 - - [06/Nov/2025 13:05:04] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:05:05,271 - INFO - 127.0.0.1 - - [06/Nov/2025 13:05:05] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:10,044 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 13:06:10,401 - INFO -  * Restarting with stat
+2025-11-06 13:06:11,638 - WARNING -  * Debugger is active!
+2025-11-06 13:06:11,642 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 13:06:11,884 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:11] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:16,705 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:16] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:16,889 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 13:06:17,041 - INFO -  * Restarting with stat
+2025-11-06 13:06:18,282 - WARNING -  * Debugger is active!
+2025-11-06 13:06:18,287 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 13:06:18,486 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:18] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:25,806 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 13:06:26,000 - INFO -  * Restarting with stat
+2025-11-06 13:06:27,055 - WARNING -  * Debugger is active!
+2025-11-06 13:06:27,058 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 13:06:27,285 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:27] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:30,689 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:30] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 13:06:30,940 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:30] "POST /process HTTP/1.1" 200 -
+2025-11-06 13:06:30,941 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:06:30,942 - INFO - 🔧 [13:06:30] Iniciando configuração do driver
+2025-11-06 13:06:30,943 - INFO - 🔧 [13:06:30] Procurando navegadores Chrome/Chromium
+2025-11-06 13:06:30,946 - INFO - 🔧 [13:06:30] Paths do Chrome verificados: 4
+2025-11-06 13:06:30,947 - INFO - 🔧 [13:06:30] Paths do Chromium verificados: 2
+2025-11-06 13:06:31,146 - INFO - ✅ [13:06:31] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:06:31,329 - INFO - ✅ [13:06:31] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:06:31,330 - INFO - 🔧 [13:06:31] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:06:31,330 - INFO - 🔧 [13:06:31] Configurando ChromeDriver
+2025-11-06 13:06:31,331 - INFO - ✅ [13:06:31] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 13:06:31,332 - INFO - 🔧 [13:06:31] Criando instância do WebDriver
+2025-11-06 13:06:33,959 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:33] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:06:34,069 - INFO - ✅ [13:06:34] Chromium inicializado - Tempo: 3.13s
+2025-11-06 13:06:34,069 - INFO - 🔧 [13:06:34] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:06:34,070 - INFO - 🔧 [13:06:34] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:06:34,070 - INFO - ✅ [13:06:34] URL validada
+2025-11-06 13:06:34,071 - INFO - 🔧 [13:06:34] Carregando página com Chromium
+2025-11-06 13:06:34,279 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:34] "GET /get-json HTTP/1.1" 200 -
+2025-11-06 13:06:41,750 - INFO - 🔧 [13:06:41] Página carregada
+2025-11-06 13:06:41,751 - INFO - 🔧 [13:06:41] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 13:06:41,770 - INFO - ✅ [13:06:41] Página carregada completamente
+2025-11-06 13:06:41,770 - INFO - 🔧 [13:06:41] Aguardando conteúdo dinâmico
+2025-11-06 13:06:49,826 - INFO - 🔧 [13:06:49] Scroll executado para carregar conteúdo
+2025-11-06 13:06:49,887 - INFO - ✅ [13:06:49] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 13:06:49,887 - INFO - 🔧 [13:06:49] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:06:49,888 - INFO - 🔧 [13:06:49] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:06:49,888 - INFO - 🔧 [13:06:49] Limpando HTML de tags não essenciais
+2025-11-06 13:06:49,894 - INFO - ✅ [13:06:49] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 13:06:49,895 - INFO - 🔧 [13:06:49] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 13:06:49,897 - INFO - 🔧 [13:06:49] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 13:06:49,898 - INFO - ✅ [13:06:49] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 13:06:50,542 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:50] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:51,900 - INFO - 🔧 [13:06:51] Parser encontrado, executando...
+2025-11-06 13:06:51,901 - INFO - 🔧 [13:06:51] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 13:06:51,901 - INFO - 🔧 [13:06:51] Iniciando subprocesso do parser
+2025-11-06 13:06:55,363 - INFO - ✅ [13:06:55] Parser executado com sucesso - Tempo: 3.46s
+2025-11-06 13:06:55,364 - INFO - 🔧 [13:06:55] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 13:06:55,364 - INFO - ✅ [13:06:55] Extração concluída com sucesso - Tempo total: 21.30s
+2025-11-06 13:06:55,365 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:06:55,365 - INFO - 🔧 [13:06:55] Fechando driver
+2025-11-06 13:06:55,644 - INFO - 127.0.0.1 - - [06/Nov/2025 13:06:55] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:06:57,593 - INFO - ✅ [13:06:57] Chromium fechado com sucesso - Tempo de vida: 26.65s
+2025-11-06 13:07:01,786 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 13:07:02,450 - INFO - 127.0.0.1 - - [06/Nov/2025 13:07:02] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:10:55,778 - INFO - 127.0.0.1 - - [06/Nov/2025 13:10:55] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:10:56,588 - INFO - 127.0.0.1 - - [06/Nov/2025 13:10:56] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:10:57,911 - INFO - 127.0.0.1 - - [06/Nov/2025 13:10:57] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:06,912 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:06] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:08,720 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:08] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:39,755 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:41,006 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:41] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:46,217 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:11:47,736 - INFO - 127.0.0.1 - - [06/Nov/2025 13:11:47] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:14,646 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:14] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:39,033 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:39,472 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:39] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:40,761 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:40] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:46,686 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:46] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:48,872 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:48] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:12:51,797 - INFO - 127.0.0.1 - - [06/Nov/2025 13:12:51] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:00,007 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:00] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:00,458 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:00] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:07,584 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:07] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:09,394 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:09,663 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:28,163 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:28] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:28,809 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 13:13:29,046 - INFO -  * Restarting with stat
+2025-11-06 13:13:30,459 - WARNING -  * Debugger is active!
+2025-11-06 13:13:30,464 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 13:13:30,677 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:30,680 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:30] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:32,084 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 13:13:32,277 - INFO -  * Restarting with stat
+2025-11-06 13:13:33,471 - WARNING -  * Debugger is active!
+2025-11-06 13:13:33,476 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 13:13:33,679 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:33] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:38,794 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:38] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:13:41,017 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:41] "OPTIONS /process HTTP/1.1" 200 -
+2025-11-06 13:13:41,334 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:41] "POST /process HTTP/1.1" 200 -
+2025-11-06 13:13:41,334 - INFO - 🚀 INICIANDO EXTRAÇÃO - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:13:41,335 - INFO - 🔧 [13:13:41] Iniciando configuração do driver
+2025-11-06 13:13:41,336 - INFO - 🔧 [13:13:41] Procurando navegadores Chrome/Chromium
+2025-11-06 13:13:41,337 - INFO - 🔧 [13:13:41] Paths do Chrome verificados: 4
+2025-11-06 13:13:41,338 - INFO - 🔧 [13:13:41] Paths do Chromium verificados: 2
+2025-11-06 13:13:41,549 - INFO - ✅ [13:13:41] Encontrado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:13:41,769 - INFO - ✅ [13:13:41] Selecionado Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:13:41,770 - INFO - 🔧 [13:13:41] Inicializando Chromium - Path: C:\Users\André\AppData\Local\Chromium\Application\chrome.exe
+2025-11-06 13:13:41,770 - INFO - 🔧 [13:13:41] Configurando ChromeDriver
+2025-11-06 13:13:41,771 - INFO - ✅ [13:13:41] ChromeDriver encontrado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\chromedriver\chromedriver.exe
+2025-11-06 13:13:41,772 - INFO - 🔧 [13:13:41] Criando instância do WebDriver
+2025-11-06 13:13:42,918 - INFO - ✅ [13:13:42] Chromium inicializado - Tempo: 1.58s
+2025-11-06 13:13:42,919 - INFO - 🔧 [13:13:42] Iniciando extração de HTML - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:13:42,919 - INFO - 🔧 [13:13:42] Validando URL - URL: https://vitrine.ufal.br/vitrine/patentes-de-invencao-e-modelo-de-utilidade/composicao-do-feromonio-sexual-e-seu-uso-no-controle-da-broca-de-cana-de-acucar
+2025-11-06 13:13:42,919 - INFO - ✅ [13:13:42] URL validada
+2025-11-06 13:13:42,920 - INFO - 🔧 [13:13:42] Carregando página com Chromium
+2025-11-06 13:13:44,655 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:44] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:47,355 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:47] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:50,660 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:50] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:51,351 - INFO - 🔧 [13:13:51] Página carregada
+2025-11-06 13:13:51,352 - INFO - 🔧 [13:13:51] Aguardando carregamento da página - Timeout: 45s
+2025-11-06 13:13:51,372 - INFO - ✅ [13:13:51] Página carregada completamente
+2025-11-06 13:13:51,372 - INFO - 🔧 [13:13:51] Aguardando conteúdo dinâmico
+2025-11-06 13:13:53,351 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:53] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:56,660 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:56] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:59,352 - INFO - 127.0.0.1 - - [06/Nov/2025 13:13:59] "GET /process-status HTTP/1.1" 200 -
+2025-11-06 13:13:59,387 - INFO - 🔧 [13:13:59] Scroll executado para carregar conteúdo
+2025-11-06 13:13:59,402 - INFO - ✅ [13:13:59] HTML capturado - Tamanho: 97752 caracteres
+2025-11-06 13:13:59,402 - INFO - 🔧 [13:13:59] Preparando para salvar HTML - Destino: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:13:59,403 - INFO - 🔧 [13:13:59] Salvando HTML - Local: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:13:59,403 - INFO - 🔧 [13:13:59] Limpando HTML de tags não essenciais
+2025-11-06 13:13:59,409 - INFO - ✅ [13:13:59] HTML limpo - Redução: 36,869 bytes (37.7%) - De: 97,752 para 60,883 caracteres
+2025-11-06 13:13:59,409 - INFO - 🔧 [13:13:59] Diretório verificado/criado - Path: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output
+2025-11-06 13:13:59,412 - INFO - 🔧 [13:13:59] Arquivo escrito - Tamanho: 60883 caracteres
+2025-11-06 13:13:59,413 - INFO - ✅ [13:13:59] HTML salvo com sucesso - Tamanho do arquivo: 61355 bytes
+2025-11-06 13:14:00,097 - INFO - 127.0.0.1 - - [06/Nov/2025 13:14:00] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:14:01,414 - INFO - 🔧 [13:14:01] Parser encontrado, executando...
+2025-11-06 13:14:01,415 - INFO - 🔧 [13:14:01] Executando parser - Script: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\ai_parser.py
+2025-11-06 13:14:01,415 - INFO - 🔧 [13:14:01] Iniciando subprocesso do parser
+2025-11-06 13:14:08,996 - INFO - ✅ [13:14:08] Parser executado com sucesso - Tempo: 7.58s
+2025-11-06 13:14:08,997 - INFO - 🔧 [13:14:08] Saída do parser - SUCCESS: Resumo gerado em: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\summary.json
+2025-11-06 13:14:08,998 - INFO - ✅ [13:14:08] Extração concluída com sucesso - Tempo total: 26.08s
+2025-11-06 13:14:08,999 - INFO - ✅ EXTRAÇÃO CONCLUÍDA - Conteúdo extraído com sucesso usando Chromium: C:\Users\André\Desktop\André\TCC\ContentGen\server\scraper\output\rendered_page.html
+2025-11-06 13:14:08,999 - INFO - 🔧 [13:14:08] Fechando driver
+2025-11-06 13:14:09,639 - INFO - 127.0.0.1 - - [06/Nov/2025 13:14:09] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 13:14:11,254 - INFO - ✅ [13:14:11] Chromium fechado com sucesso - Tempo de vida: 29.92s
+2025-11-06 13:14:15,942 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 13:14:16,343 - INFO - 127.0.0.1 - - [06/Nov/2025 13:14:16] "GET /get-api-key HTTP/1.1" 200 -
+2025-11-06 14:53:26,140 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.5.11:5000
+2025-11-06 14:53:26,141 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-06 14:53:26,145 - INFO -  * Restarting with stat
+2025-11-06 14:53:27,090 - WARNING -  * Debugger is active!
+2025-11-06 14:53:27,098 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:53:47,581 - INFO - 127.0.0.1 - - [06/Nov/2025 14:53:47] "GET / HTTP/1.1" 200 -
+2025-11-06 14:53:47,656 - INFO - 127.0.0.1 - - [06/Nov/2025 14:53:47] "[33mGET /global/script/home.js HTTP/1.1[0m" 404 -
+2025-11-06 14:53:47,658 - INFO - 127.0.0.1 - - [06/Nov/2025 14:53:47] "GET /style.css HTTP/1.1" 200 -
+2025-11-06 14:54:00,672 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-06 14:54:18,813 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:18] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2025-11-06 14:54:18,837 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-06 14:54:24,110 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:24] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-06 14:54:24,167 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:24] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-06 14:54:24,195 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:24] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2025-11-06 14:54:24,198 - INFO - 127.0.0.1 - - [06/Nov/2025 14:54:24] "[33mGET /global/script/home.js HTTP/1.1[0m" 404 -
+2025-11-06 14:54:41,152 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:41] "GET / HTTP/1.1" 200 -
+2025-11-06 14:54:41,219 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:41] "[33mGET /global/script/home.js HTTP/1.1[0m" 404 -
+2025-11-06 14:54:41,220 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:41] "GET /style.css HTTP/1.1" 200 -
+2025-11-06 14:54:41,427 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-06 14:54:46,602 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:46] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2025-11-06 14:54:53,449 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:53] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-06 14:54:53,561 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:53] "[33mGET /global/script/home.js HTTP/1.1[0m" 404 -
+2025-11-06 14:54:53,561 - INFO - 192.168.5.11 - - [06/Nov/2025 14:54:53] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2025-11-06 14:57:42,271 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:57:42,452 - INFO -  * Restarting with stat
+2025-11-06 14:57:43,427 - WARNING -  * Debugger is active!
+2025-11-06 14:57:43,433 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:57:44,973 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:57:45,116 - INFO -  * Restarting with stat
+2025-11-06 14:57:46,120 - WARNING -  * Debugger is active!
+2025-11-06 14:57:46,126 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:57:51,234 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:57:51,382 - INFO -  * Restarting with stat
+2025-11-06 14:57:52,398 - WARNING -  * Debugger is active!
+2025-11-06 14:57:52,403 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:57:55,998 - INFO - 192.168.5.11 - - [06/Nov/2025 14:57:55] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-06 14:57:56,152 - INFO - 192.168.5.11 - - [06/Nov/2025 14:57:56] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-11-06 14:57:56,157 - INFO - 192.168.5.11 - - [06/Nov/2025 14:57:56] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-11-06 14:57:56,331 - INFO - 192.168.5.11 - - [06/Nov/2025 14:57:56] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-11-06 14:58:06,974 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:58:07,118 - INFO -  * Restarting with stat
+2025-11-06 14:58:08,059 - WARNING -  * Debugger is active!
+2025-11-06 14:58:08,065 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:58:09,558 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:58:09,703 - INFO -  * Restarting with stat
+2025-11-06 14:58:10,720 - WARNING -  * Debugger is active!
+2025-11-06 14:58:10,741 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 14:58:12,276 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 14:58:12,417 - INFO -  * Restarting with stat
+2025-11-06 14:58:13,441 - WARNING -  * Debugger is active!
+2025-11-06 14:58:13,446 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 15:02:37,763 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 15:02:37,974 - INFO -  * Restarting with stat
+2025-11-06 15:56:14,205 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.16.185:5000
+2025-11-06 15:56:14,207 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-06 15:56:14,211 - INFO -  * Restarting with stat
+2025-11-06 15:56:16,133 - WARNING -  * Debugger is active!
+2025-11-06 15:56:16,139 - INFO -  * Debugger PIN: 758-118-382
+2025-11-06 15:57:04,700 - INFO - 127.0.0.1 - - [06/Nov/2025 15:57:04] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-06 15:57:24,239 - INFO -  * Detected change in 'C:\\Users\\André\\Desktop\\André\\TCC\\ContentGen\\server\\main.py', reloading
+2025-11-06 15:57:24,546 - INFO -  * Restarting with stat
+2025-11-06 15:57:55,666 - INFO -  * Restarting with stat
